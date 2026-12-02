@@ -44,3 +44,5 @@
 
 [pull]
 	rebase = true
+[url "ssh://git@ssh.github.com:443/"]
+	insteadOf = git@github.com:
